@@ -270,7 +270,7 @@ Each step emits a 5-signal `EcommerceReward`:
 
 We use **GRPO via HuggingFace TRL + Unsloth** instead of PPO. GRPO eliminates the need for a separate Value Model by generating multiple completions (4 per prompt) and comparing them relatively — the best completion in the group gets reinforced. This saves ~50% VRAM.
 
-### Model: Qwen3-1.7B (or Llama-3.2-3B-Instruct)
+### Model: Llama-3.2-3B-Instruct
 
 Fine-tuned with **LoRA (Low-Rank Adaptation)** via Unsloth:
 - **LoRA rank:** 16
