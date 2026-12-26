@@ -1,19 +1,3 @@
----
-title: Ecommerce Agent Env
-emoji: 🛒
-colorFrom: blue
-colorTo: green
-sdk: docker
-app_port: 8000
-pinned: false
-tags:
-  - openenv
-  - reinforcement-learning
-  - grpo
-  - e-commerce
----
-
-
 
 # 🛒 E-Commerce Customer Interaction RL Agent
 
