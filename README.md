@@ -24,7 +24,7 @@
 
 ---
 
-## 🎯 Motivation: Why This Problem is Hard
+## 🎯 The Problem
 
 Traditional customer support bots operate on rigid decision trees. But real e-commerce is chaotic. Consider these scenarios that break every conventional chatbot:
 
